@@ -15,12 +15,14 @@ After running the benchmark, even if it fails mid-way the following command read
 | 3 | `openai/gpt-5.6-terra` | V | -- | 3/3 | 66.2 | $0.77 | $13.95 | 3/3 | 260,255 | 20,740 |
 | 4 | `openai/gpt-5.6-sol` | V | -- | 3/3 | 66.2s | $0.37 | $6.65 | 3/3 | 48,229 | 17,419 |
 | 5 | `openai/gpt-6-astra` | V | -- | 3/3 | 81.2s | $1.76 | $26.06 | 3/3 | 123,840 | 10,481 |
+| 7 | `moonshotai/kimi-k3.1-pro` | V | -- | 3/3 | 96.1s | - | - | 3/3 | 138,213 | 28,845 |
 | 6 | `openai/gpt-5.6-terra-pro` | V | -- | 3/3 | 97.1 | $1.73 | $21.36 | 3/3 | 464,384 | 66,577 |
 | 7 | `anthropic/claude-opus-5` | V | -- | 3/3 | 99.7 | $1.48 | $17.83 | 3/3 | 154,825 | 28,293 |
 | 8 | `openai/gpt-6-sol` | V | yes | 3/3 | 102.5s | - | - | 3/3 | 98,840 | 31,096 |
 | 9 | `anthropic/claude-fable-5` | V | yes | 3/3 | 105.3 | $2.93 | $33.34 | 3/3 | 145,111 | 29,483 |
 | 10 | `anthropic/claude-fable-5.1` | V | yes | 3/3 | 108.1 | $3.16 | $35.06 | 3/3 | 192,510 | 24,656 |
 | 11 | `deepseek/deepseek-v4.1-flash` | T | yes | 3/3 | 112.8s | $0.09 | $0.92 | 3/3 | 164,518 | 103,686 |
+| 14 | `minimax/minimax-m4` | V | -- | 3/3 | 113.2s | - | - | 3/3 | 150,527 | 48,503 |
 | 12 | `qwen/qwen3.8-flash` | V | -- | 3/3 | 118.6s | $0.04 | $0.39 | 3/3 | 146,990 | 35,629 |
 | 13 | `google/gemini-4-argon` | V | -- | 3/3 | 119.2s | $0.43 | $4.33 | 3/3 | 85,669 | 25,833 |
 | 14 | `google/gemini-3.8-flash` | V | yes | 3/3 | 129.4s | $0.47 | $4.34 | 3/3 | 344,179 | 56,051 |
@@ -33,6 +35,7 @@ After running the benchmark, even if it fails mid-way the following command read
 | 21 | `z-ai/glm-5.3` | T | -- | 3/3 | 404.7 | $1.86 | $5.51 | 3/3 | 957,568 | 117,955 |
 | 22 | `x-ai/grok-4.6` | V | -- | 3/3 | 418.2 | $0.76 | $2.19 | 3/3 | 102,119 | 93,413 |
 | 23 | `moonshotai/kimi-k3` | V | -- | 3/3 | 499.2 | $3.89 | $9.35 | 3/3 | 900,394 | 119,054 |
+| 36 | `~google/gemini-neon-latest` | V | -- | 3/3 | 473.2s | - | - | 3/3 | 160,249 | 133,525 |
 | 24 | `meta/muse-spark-open` | V | -- | 3/3 | 492.5s | $0.90 | $2.19 | 3/3 | 177,563 | 159,074 |
 | 25 | `qwen/qwen3.8-max` | V | -- | 3/3 | 499.6 | $1.00 | $2.39 | 3/3 | 258,427 | 79,789 |
 | 26 | `~deepseek/deepseek-v4-flash-latest` | T | -- | 3/3 | 527.4 | $0.13 | $0.30 | 3/3 | 1,396,193 | 218,938 |

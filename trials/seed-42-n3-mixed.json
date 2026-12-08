@@ -5,7 +5,7 @@
   "difficulty": "mixed",
   "puzzle_fingerprint": "f42eb002956177cf75600157e616c6a5fe9fa142ae4ede4c71db6ac470bafbce",
   "created_at": "2026-08-22T10:33:26+00:00",
-  "updated_at": "2026-10-20T20:21:35+00:00",
+  "updated_at": "2026-12-08T07:28:52+00:00",
   "entries": [
     {
       "model": "deepseek/deepseek-v4.1-flash-1017",
@@ -57,7 +57,8 @@
       "middleware": false,
       "recorded_at": "2026-10-19T01:20:54+00:00",
       "rev": "03cd6fe",
-      "runs": 1
+      "runs": 2,
+      "last_attempt_at": "2026-12-08T07:27:48+00:00"
     },
     {
       "model": "anthropic/claude-opus-5.5",
@@ -109,7 +110,8 @@
       "middleware": false,
       "recorded_at": "2026-09-24T00:04:41+00:00",
       "rev": "bc20f17",
-      "runs": 1
+      "runs": 2,
+      "last_attempt_at": "2026-12-08T07:28:50+00:00"
     },
     {
       "model": "anthropic/claude-opus-5.5",
@@ -213,8 +215,8 @@
         "total_output_tokens": 20740
       },
       "recorded_at": "2026-08-23T03:30:27+00:00",
-      "runs": 5,
-      "last_attempt_at": "2026-09-24T00:04:08+00:00",
+      "runs": 6,
+      "last_attempt_at": "2026-12-08T07:28:33+00:00",
       "middleware": false
     },
     {
@@ -267,13 +269,14 @@
       "middleware": false,
       "recorded_at": "2026-09-24T00:04:04+00:00",
       "rev": "bc20f17",
-      "runs": 8,
+      "runs": 9,
       "previous_best": {
         "accuracy": 1.0,
         "avg_elapsed_s": 97.9452752686678,
         "total_tokens": 141406,
         "recorded_at": "2026-08-22T10:33:26+00:00"
-      }
+      },
+      "last_attempt_at": "2026-12-08T07:28:28+00:00"
     },
     {
       "model": "openai/gpt-5.6-sol",
@@ -385,7 +388,8 @@
       "middleware": false,
       "recorded_at": "2026-09-24T00:04:45+00:00",
       "rev": "bc20f17",
-      "runs": 1
+      "runs": 2,
+      "last_attempt_at": "2026-12-08T07:28:52+00:00"
     },
     {
       "model": "openai/gpt-6-astra",
@@ -499,6 +503,58 @@
       "middleware": false
     },
     {
+      "model": "moonshotai/kimi-k3.1-pro",
+      "n_puzzles": 3,
+      "n_correct": 3,
+      "n_errors": 0,
+      "n_output_images": 3,
+      "output_rate": 1.0,
+      "accuracy": 1.0,
+      "avg_elapsed_s": 96.05831753499963,
+      "input_tokens": 138213,
+      "output_tokens": 28845,
+      "total_tokens": 167058,
+      "tokens_per_correct": 55686.0,
+      "per_difficulty": {
+        "easy": {
+          "n": 1,
+          "correct": 1
+        },
+        "medium": {
+          "n": 1,
+          "correct": 1
+        },
+        "hard": {
+          "n": 1,
+          "correct": 1
+        }
+      },
+      "learning": {
+        "warmup_elapsed_s": 154.81592356599867,
+        "warmup_correct": true,
+        "warmup_total_tokens": 67340,
+        "steady_state_avg_elapsed_s": 66.67951451950012,
+        "steady_state_avg_total_tokens": 49859.0,
+        "steady_state_accuracy": 1.0,
+        "speedup_after_warmup": 2.321791402976149
+      },
+      "session": {
+        "summary": true,
+        "n_puzzles": 3,
+        "n_rounds": 3,
+        "n_solved": 3,
+        "n_resumed": 0,
+        "interrupted": false,
+        "total_elapsed": 288.17987365800036,
+        "total_input_tokens": 138213,
+        "total_output_tokens": 28845
+      },
+      "middleware": false,
+      "recorded_at": "2026-12-08T07:27:39+00:00",
+      "rev": "99bdf01-dirty",
+      "runs": 1
+    },
+    {
       "model": "openai/gpt-5.6-terra-pro",
       "n_puzzles": 3,
       "n_correct": 3,
@@ -600,7 +656,8 @@
       "middleware": false,
       "recorded_at": "2026-09-24T00:04:13+00:00",
       "rev": "bc20f17",
-      "runs": 1
+      "runs": 2,
+      "last_attempt_at": "2026-12-08T07:28:36+00:00"
     },
     {
       "model": "anthropic/claude-opus-5",
@@ -936,6 +993,58 @@
       "last_attempt_at": "2026-09-23T05:58:29+00:00"
     },
     {
+      "model": "minimax/minimax-m4",
+      "n_puzzles": 3,
+      "n_correct": 3,
+      "n_errors": 0,
+      "n_output_images": 3,
+      "output_rate": 1.0,
+      "accuracy": 1.0,
+      "avg_elapsed_s": 113.23229746566692,
+      "input_tokens": 150527,
+      "output_tokens": 48503,
+      "total_tokens": 199030,
+      "tokens_per_correct": 66343.33333333333,
+      "per_difficulty": {
+        "easy": {
+          "n": 1,
+          "correct": 1
+        },
+        "medium": {
+          "n": 1,
+          "correct": 1
+        },
+        "hard": {
+          "n": 1,
+          "correct": 1
+        }
+      },
+      "learning": {
+        "warmup_elapsed_s": 129.1593657530002,
+        "warmup_correct": true,
+        "warmup_total_tokens": 68829,
+        "steady_state_avg_elapsed_s": 105.26876332200027,
+        "steady_state_avg_total_tokens": 65100.5,
+        "steady_state_accuracy": 1.0,
+        "speedup_after_warmup": 1.226948637725727
+      },
+      "session": {
+        "summary": true,
+        "n_puzzles": 3,
+        "n_rounds": 3,
+        "n_solved": 3,
+        "n_resumed": 0,
+        "interrupted": false,
+        "total_elapsed": 339.70189776000007,
+        "total_input_tokens": 150527,
+        "total_output_tokens": 48503
+      },
+      "middleware": false,
+      "recorded_at": "2026-12-08T06:08:04+00:00",
+      "rev": "99bdf01-dirty",
+      "runs": 1
+    },
+    {
       "model": "anthropic/claude-opus-5",
       "n_puzzles": 3,
       "n_correct": 3,
@@ -1039,7 +1148,8 @@
       "middleware": false,
       "recorded_at": "2026-10-11T22:29:18+00:00",
       "rev": "e8af096",
-      "runs": 1
+      "runs": 2,
+      "last_attempt_at": "2026-12-08T07:28:38+00:00"
     },
     {
       "model": "google/gemini-4-argon",
@@ -1518,8 +1628,8 @@
         "total_output_tokens": 0
       },
       "recorded_at": "2026-08-22T10:33:26+00:00",
-      "runs": 10,
-      "last_attempt_at": "2026-09-24T00:03:52+00:00",
+      "runs": 11,
+      "last_attempt_at": "2026-12-08T07:28:22+00:00",
       "middleware": false
     },
     {
@@ -1572,7 +1682,8 @@
       "middleware": false,
       "recorded_at": "2026-09-24T00:04:32+00:00",
       "rev": "bc20f17",
-      "runs": 1
+      "runs": 2,
+      "last_attempt_at": "2026-12-08T07:28:47+00:00"
     },
     {
       "model": "anthropic/claude-sonnet-5",
@@ -1678,6 +1789,110 @@
       "middleware": true,
       "recorded_at": "2026-09-23T05:55:06+00:00",
       "rev": "bc20f17",
+      "runs": 1
+    },
+    {
+      "model": "thinkingmachines/inkling-2-small",
+      "n_puzzles": 3,
+      "n_correct": 3,
+      "n_errors": 0,
+      "n_output_images": 3,
+      "output_rate": 1.0,
+      "accuracy": 1.0,
+      "avg_elapsed_s": 231.02944835966687,
+      "input_tokens": 439356,
+      "output_tokens": 402146,
+      "total_tokens": 841502,
+      "tokens_per_correct": 280500.6666666667,
+      "per_difficulty": {
+        "easy": {
+          "n": 1,
+          "correct": 1
+        },
+        "medium": {
+          "n": 1,
+          "correct": 1
+        },
+        "hard": {
+          "n": 1,
+          "correct": 1
+        }
+      },
+      "learning": {
+        "warmup_elapsed_s": 55.54885262500011,
+        "warmup_correct": true,
+        "warmup_total_tokens": 141234,
+        "steady_state_avg_elapsed_s": 318.76974622700027,
+        "steady_state_avg_total_tokens": 350134.0,
+        "steady_state_accuracy": 1.0,
+        "speedup_after_warmup": 0.17426011496537383
+      },
+      "session": {
+        "summary": true,
+        "n_puzzles": 3,
+        "n_rounds": 3,
+        "n_solved": 3,
+        "n_resumed": 0,
+        "interrupted": false,
+        "total_elapsed": 693.0931758310007,
+        "total_input_tokens": 439356,
+        "total_output_tokens": 402146
+      },
+      "middleware": false,
+      "recorded_at": "2026-12-08T05:53:08+00:00",
+      "rev": "99bdf01-dirty",
+      "runs": 1
+    },
+    {
+      "model": "qwen/qwen4-35b-a3b",
+      "n_puzzles": 3,
+      "n_correct": 3,
+      "n_errors": 0,
+      "n_output_images": 3,
+      "output_rate": 1.0,
+      "accuracy": 1.0,
+      "avg_elapsed_s": 239.2478842933336,
+      "input_tokens": 227414,
+      "output_tokens": 188269,
+      "total_tokens": 415683,
+      "tokens_per_correct": 138561.0,
+      "per_difficulty": {
+        "easy": {
+          "n": 1,
+          "correct": 1
+        },
+        "medium": {
+          "n": 1,
+          "correct": 1
+        },
+        "hard": {
+          "n": 1,
+          "correct": 1
+        }
+      },
+      "learning": {
+        "warmup_elapsed_s": 73.18944227600059,
+        "warmup_correct": true,
+        "warmup_total_tokens": 105768,
+        "steady_state_avg_elapsed_s": 322.2771053020001,
+        "steady_state_avg_total_tokens": 154957.5,
+        "steady_state_accuracy": 1.0,
+        "speedup_after_warmup": 0.22710096706192043
+      },
+      "session": {
+        "summary": true,
+        "n_puzzles": 3,
+        "n_rounds": 3,
+        "n_solved": 3,
+        "n_resumed": 0,
+        "interrupted": false,
+        "total_elapsed": 717.7489005130001,
+        "total_input_tokens": 227414,
+        "total_output_tokens": 188269
+      },
+      "middleware": false,
+      "recorded_at": "2026-12-08T05:41:31+00:00",
+      "rev": "99bdf01-dirty",
       "runs": 1
     },
     {
@@ -1842,8 +2057,8 @@
       "middleware": false,
       "recorded_at": "2026-09-02T17:09:55+00:00",
       "rev": "c7ed615",
-      "runs": 3,
-      "last_attempt_at": "2026-09-24T00:03:46+00:00"
+      "runs": 4,
+      "last_attempt_at": "2026-12-08T07:28:20+00:00"
     },
     {
       "model": "meta/muse-spark-1.3",
@@ -1895,8 +2110,8 @@
       "middleware": false,
       "recorded_at": "2026-09-04T03:32:24+00:00",
       "rev": "d211601",
-      "runs": 2,
-      "last_attempt_at": "2026-09-24T00:04:00+00:00"
+      "runs": 3,
+      "last_attempt_at": "2026-12-08T07:28:26+00:00"
     },
     {
       "model": "meta/muse-spark-1.3",
@@ -2008,8 +2223,8 @@
       "middleware": false,
       "recorded_at": "2026-09-02T18:12:24+00:00",
       "rev": "c7ed615",
-      "runs": 3,
-      "last_attempt_at": "2026-09-23T23:23:40+00:00"
+      "runs": 4,
+      "last_attempt_at": "2026-12-08T07:28:13+00:00"
     },
     {
       "model": "z-ai/glm-5.3-flash",
@@ -2119,9 +2334,67 @@
         "total_output_tokens": 0
       },
       "recorded_at": "2026-08-22T10:33:26+00:00",
-      "runs": 9,
-      "last_attempt_at": "2026-09-23T23:23:53+00:00",
+      "runs": 10,
+      "last_attempt_at": "2026-12-08T07:27:44+00:00",
       "middleware": false
+    },
+    {
+      "model": "xiaomi/mimo-v2.6-flash",
+      "n_puzzles": 3,
+      "n_correct": 3,
+      "n_errors": 0,
+      "n_output_images": 3,
+      "output_rate": 1.0,
+      "accuracy": 1.0,
+      "avg_elapsed_s": 324.1485572873333,
+      "input_tokens": 173359,
+      "output_tokens": 66285,
+      "total_tokens": 239644,
+      "tokens_per_correct": 79881.33333333333,
+      "per_difficulty": {
+        "easy": {
+          "n": 1,
+          "correct": 1
+        },
+        "medium": {
+          "n": 1,
+          "correct": 1
+        },
+        "hard": {
+          "n": 1,
+          "correct": 1
+        }
+      },
+      "learning": {
+        "warmup_elapsed_s": 372.440286943,
+        "warmup_correct": true,
+        "warmup_total_tokens": 99644,
+        "steady_state_avg_elapsed_s": 300.00269245949994,
+        "steady_state_avg_total_tokens": 70000.0,
+        "steady_state_accuracy": 1.0,
+        "speedup_after_warmup": 1.241456481239011
+      },
+      "session": {
+        "summary": true,
+        "n_puzzles": 3,
+        "n_rounds": 3,
+        "n_solved": 3,
+        "n_resumed": 3,
+        "interrupted": false,
+        "total_elapsed": 0.0009141619993897621,
+        "total_input_tokens": 0,
+        "total_output_tokens": 0
+      },
+      "middleware": false,
+      "recorded_at": "2026-12-08T07:28:03+00:00",
+      "rev": "99bdf01-dirty",
+      "runs": 2,
+      "previous_best": {
+        "accuracy": 0.6666666666666666,
+        "avg_elapsed_s": 324.1485572873333,
+        "total_tokens": 239644,
+        "recorded_at": "2026-09-23T23:23:17+00:00"
+      }
     },
     {
       "model": "xiaomi/mimo-v2.6-flash",
@@ -2447,8 +2720,8 @@
         "total_output_tokens": 65187
       },
       "recorded_at": "2026-08-22T10:33:26+00:00",
-      "runs": 11,
-      "last_attempt_at": "2026-09-23T23:23:34+00:00",
+      "runs": 12,
+      "last_attempt_at": "2026-12-08T07:28:10+00:00",
       "middleware": false
     },
     {
@@ -2499,8 +2772,8 @@
         "total_output_tokens": 93413
       },
       "recorded_at": "2026-08-22T10:33:26+00:00",
-      "runs": 8,
-      "last_attempt_at": "2026-09-24T00:04:27+00:00",
+      "runs": 9,
+      "last_attempt_at": "2026-12-08T07:28:43+00:00",
       "middleware": false
     },
     {
@@ -2614,13 +2887,14 @@
       "middleware": false,
       "recorded_at": "2026-09-23T23:23:47+00:00",
       "rev": "bc20f17",
-      "runs": 8,
+      "runs": 9,
       "previous_best": {
         "accuracy": 1.0,
         "avg_elapsed_s": 499.15289174433565,
         "total_tokens": 1019448,
         "recorded_at": "2026-08-22T10:33:26+00:00"
-      }
+      },
+      "last_attempt_at": "2026-12-08T07:28:16+00:00"
     },
     {
       "model": "moonshotai/kimi-k3",
@@ -2683,6 +2957,58 @@
       }
     },
     {
+      "model": "~google/gemini-neon-latest",
+      "n_puzzles": 3,
+      "n_correct": 3,
+      "n_errors": 0,
+      "n_output_images": 3,
+      "output_rate": 1.0,
+      "accuracy": 1.0,
+      "avg_elapsed_s": 473.1845369183332,
+      "input_tokens": 160249,
+      "output_tokens": 133525,
+      "total_tokens": 293774,
+      "tokens_per_correct": 97924.66666666667,
+      "per_difficulty": {
+        "easy": {
+          "n": 1,
+          "correct": 1
+        },
+        "medium": {
+          "n": 1,
+          "correct": 1
+        },
+        "hard": {
+          "n": 1,
+          "correct": 1
+        }
+      },
+      "learning": {
+        "warmup_elapsed_s": 547.3998787180008,
+        "warmup_correct": true,
+        "warmup_total_tokens": 101950,
+        "steady_state_avg_elapsed_s": 436.07686601849946,
+        "steady_state_avg_total_tokens": 95912.0,
+        "steady_state_accuracy": 1.0,
+        "speedup_after_warmup": 1.2552830048424966
+      },
+      "session": {
+        "summary": true,
+        "n_puzzles": 3,
+        "n_rounds": 3,
+        "n_solved": 3,
+        "n_resumed": 0,
+        "interrupted": false,
+        "total_elapsed": 1419.5585139560008,
+        "total_input_tokens": 160249,
+        "total_output_tokens": 133525
+      },
+      "middleware": false,
+      "recorded_at": "2026-12-08T07:22:48+00:00",
+      "rev": "99bdf01-dirty",
+      "runs": 1
+    },
+    {
       "model": "qwen/qwen3.8-2.4t-a95b",
       "n_puzzles": 3,
       "n_correct": 3,
@@ -2732,13 +3058,14 @@
       "middleware": false,
       "recorded_at": "2026-09-23T23:24:00+00:00",
       "rev": "bc20f17",
-      "runs": 4,
+      "runs": 5,
       "previous_best": {
         "accuracy": 0.6666666666666666,
         "avg_elapsed_s": 486.89602776099247,
         "total_tokens": 746354,
         "recorded_at": "2026-09-04T03:44:05+00:00"
-      }
+      },
+      "last_attempt_at": "2026-12-08T07:27:57+00:00"
     },
     {
       "model": "meta/muse-spark-open",
@@ -2790,7 +3117,8 @@
       "middleware": false,
       "recorded_at": "2026-10-15T19:20:31+00:00",
       "rev": "52d500d",
-      "runs": 1
+      "runs": 2,
+      "last_attempt_at": "2026-12-08T07:27:54+00:00"
     },
     {
       "model": "qwen/qwen3.8-max",
@@ -2840,8 +3168,8 @@
         "total_output_tokens": 79789
       },
       "recorded_at": "2026-08-22T10:33:26+00:00",
-      "runs": 8,
-      "last_attempt_at": "2026-09-24T00:04:22+00:00",
+      "runs": 9,
+      "last_attempt_at": "2026-12-08T07:28:41+00:00",
       "middleware": false
     },
     {
@@ -3110,8 +3438,8 @@
         "total_output_tokens": 0
       },
       "recorded_at": "2026-08-22T10:33:26+00:00",
-      "runs": 10,
-      "last_attempt_at": "2026-09-23T23:23:12+00:00",
+      "runs": 11,
+      "last_attempt_at": "2026-12-08T07:27:59+00:00",
       "middleware": false
     },
     {
@@ -3164,7 +3492,8 @@
       "middleware": false,
       "recorded_at": "2026-09-23T23:23:25+00:00",
       "rev": "bc20f17",
-      "runs": 1
+      "runs": 2,
+      "last_attempt_at": "2026-12-08T07:28:06+00:00"
     },
     {
       "model": "xiaomi/mimo-v2.6-pro",
@@ -3555,58 +3884,6 @@
         "total_tokens": 267125,
         "recorded_at": "2026-08-22T10:33:26+00:00"
       }
-    },
-    {
-      "model": "xiaomi/mimo-v2.6-flash",
-      "n_puzzles": 3,
-      "n_correct": 2,
-      "n_errors": 0,
-      "n_output_images": 3,
-      "output_rate": 1.0,
-      "accuracy": 0.6666666666666666,
-      "avg_elapsed_s": 324.1485572873333,
-      "input_tokens": 173359,
-      "output_tokens": 66285,
-      "total_tokens": 239644,
-      "tokens_per_correct": 119822.0,
-      "per_difficulty": {
-        "easy": {
-          "n": 1,
-          "correct": 1
-        },
-        "medium": {
-          "n": 1,
-          "correct": 0
-        },
-        "hard": {
-          "n": 1,
-          "correct": 1
-        }
-      },
-      "learning": {
-        "warmup_elapsed_s": 372.440286943,
-        "warmup_correct": true,
-        "warmup_total_tokens": 99644,
-        "steady_state_avg_elapsed_s": 300.00269245949994,
-        "steady_state_avg_total_tokens": 70000.0,
-        "steady_state_accuracy": 0.5,
-        "speedup_after_warmup": 1.241456481239011
-      },
-      "session": {
-        "summary": true,
-        "n_puzzles": 3,
-        "n_rounds": 3,
-        "n_solved": 3,
-        "n_resumed": 3,
-        "interrupted": false,
-        "total_elapsed": 0.000945042003877461,
-        "total_input_tokens": 0,
-        "total_output_tokens": 0
-      },
-      "middleware": false,
-      "recorded_at": "2026-09-23T23:23:17+00:00",
-      "rev": "bc20f17",
-      "runs": 1
     },
     {
       "model": "anthropic/claude-opus-4.5",
@@ -4350,6 +4627,111 @@
       "middleware": false
     },
     {
+      "model": "z-ai/glm-5.4",
+      "n_puzzles": 3,
+      "n_correct": 0,
+      "n_errors": 3,
+      "n_output_images": 0,
+      "output_rate": 0.0,
+      "accuracy": 0.0,
+      "avg_elapsed_s": 184.13643883899962,
+      "input_tokens": 5549741,
+      "output_tokens": 122198,
+      "total_tokens": 5671939,
+      "tokens_per_correct": null,
+      "per_difficulty": {
+        "easy": {
+          "n": 1,
+          "correct": 0
+        },
+        "medium": {
+          "n": 1,
+          "correct": 0
+        },
+        "hard": {
+          "n": 1,
+          "correct": 0
+        }
+      },
+      "learning": {
+        "warmup_elapsed_s": 136.21562001599978,
+        "warmup_correct": false,
+        "warmup_total_tokens": 1329755,
+        "steady_state_avg_elapsed_s": 208.09684825049953,
+        "steady_state_avg_total_tokens": 2171092.0,
+        "steady_state_accuracy": 0.0,
+        "speedup_after_warmup": 0.654578006160037
+      },
+      "session": {
+        "summary": true,
+        "n_puzzles": 3,
+        "n_rounds": 3,
+        "n_solved": 0,
+        "n_resumed": 0,
+        "interrupted": false,
+        "total_elapsed": 552.4138051179998,
+        "total_input_tokens": 5549741,
+        "total_output_tokens": 122198
+      },
+      "middleware": false,
+      "recorded_at": "2026-12-08T06:02:22+00:00",
+      "rev": "99bdf01-dirty",
+      "runs": 1
+    },
+    {
+      "model": "inclusionai/ling-3.2-air",
+      "n_puzzles": 3,
+      "n_correct": 0,
+      "n_errors": 3,
+      "n_output_images": 0,
+      "output_rate": 0.0,
+      "accuracy": 0.0,
+      "avg_elapsed_s": 301.6512645160001,
+      "input_tokens": 16504972,
+      "output_tokens": 30490,
+      "total_tokens": 16535462,
+      "tokens_per_correct": null,
+      "per_difficulty": {
+        "easy": {
+          "n": 1,
+          "correct": 0
+        },
+        "medium": {
+          "n": 1,
+          "correct": 0
+        },
+        "hard": {
+          "n": 1,
+          "correct": 0
+        }
+      },
+      "learning": {
+        "warmup_elapsed_s": 324.073811149,
+        "warmup_correct": false,
+        "warmup_total_tokens": 1356289,
+        "steady_state_avg_elapsed_s": 290.4399911995001,
+        "steady_state_avg_total_tokens": 7589586.5,
+        "steady_state_accuracy": 0.0,
+        "speedup_after_warmup": 1.1158029919040906
+      },
+      "session": {
+        "summary": true,
+        "n_puzzles": 3,
+        "n_rounds": 3,
+        "n_solved": 0,
+        "n_resumed": 0,
+        "interrupted": false,
+        "total_elapsed": 904.958586423,
+        "total_input_tokens": 16504972,
+        "total_output_tokens": 30490
+      },
+      "middleware": false,
+      "recorded_at": "2026-12-08T01:08:56+00:00",
+      "rev": "99bdf01-dirty",
+      "runs": 2,
+      "last_attempt_at": "2026-12-08T05:29:30+00:00"
+    },
+    {
       "model": "qwen/qwen3.8-flash",
       "n_puzzles": 3,
       "n_correct": 0,
@@ -4411,10 +4793,10 @@
       "n_output_images": 0,
       "output_rate": 0.0,
       "accuracy": 0.0,
-      "avg_elapsed_s": 1066.3754810303362,
-      "input_tokens": 4877580,
-      "output_tokens": 260648,
-      "total_tokens": 5138228,
+      "avg_elapsed_s": 1019.7305593933337,
+      "input_tokens": 3369494,
+      "output_tokens": 472184,
+      "total_tokens": 3841678,
       "tokens_per_correct": null,
       "per_difficulty": {
         "easy": {
@@ -4431,13 +4813,13 @@
         }
       },
       "learning": {
-        "warmup_elapsed_s": 1264.881880800007,
+        "warmup_elapsed_s": 1200.2116331720008,
         "warmup_correct": false,
-        "warmup_total_tokens": 139153,
-        "steady_state_avg_elapsed_s": 967.1222811455009,
-        "steady_state_avg_total_tokens": 2499537.5,
+        "warmup_total_tokens": 788779,
+        "steady_state_avg_elapsed_s": 929.4900225040001,
+        "steady_state_avg_total_tokens": 1526449.5,
         "steady_state_accuracy": 0.0,
-        "speedup_after_warmup": 1.3078820594452925
+        "speedup_after_warmup": 1.2912582212971906
       },
       "session": {
         "summary": true,
@@ -4446,14 +4828,20 @@
         "n_solved": 0,
         "n_resumed": 0,
         "interrupted": false,
-        "total_elapsed": 3199.130332436005,
-        "total_input_tokens": 4877580,
-        "total_output_tokens": 260648
+        "total_elapsed": 3059.1960689800007,
+        "total_input_tokens": 3369494,
+        "total_output_tokens": 472184
       },
       "middleware": false,
-      "recorded_at": "2026-09-23T23:22:44+00:00",
-      "rev": "bc20f17",
-      "runs": 1
+      "recorded_at": "2026-12-08T06:59:05+00:00",
+      "rev": "99bdf01-dirty",
+      "runs": 2,
+      "previous_best": {
+        "accuracy": 0.0,
+        "avg_elapsed_s": 1066.3754810303362,
+        "total_tokens": 5138228,
+        "recorded_at": "2026-09-23T23:22:44+00:00"
+      }
     },
     {
       "model": "x-ai/grok-4.7",
